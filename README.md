@@ -71,6 +71,7 @@ The app will run locally at [http://localhost:5173](http://localhost:5173)
 - [React](https://react.dev/)
 - [Vite](https://vitejs.dev/)
 - [`lucide-react`](https://www.npmjs.com/package/lucide-react) – Beautiful, consistent icons
+- [`react-toastify`](https://www.npmjs.com/package/react-toastify) – Beautiful, consistent alerts
 
 ---
 
